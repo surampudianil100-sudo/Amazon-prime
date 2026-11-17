@@ -1,0 +1,12 @@
+node_modules
+build
+.git
+.gitignore
+.env
+.env.*
+npm-debug.log*
+README.md
+Project_WriteUp.docx
+terraform_code
+k8s_files
+pipeline_script
